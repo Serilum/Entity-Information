@@ -1,8 +1,8 @@
 package com.serilum.entityinformation;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveEntityEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
 import com.serilum.entityinformation.cmds.CommandIst;
 import com.serilum.entityinformation.events.InformationEvent;
 import com.serilum.entityinformation.util.Reference;

@@ -1,7 +1,7 @@
 package com.serilum.entityinformation.events;
 import com.serilum.entityinformation.util.Reference;
 
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;

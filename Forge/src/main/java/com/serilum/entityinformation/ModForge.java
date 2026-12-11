@@ -1,7 +1,7 @@
 package com.serilum.entityinformation;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.entityinformation.forge.events.ForgeInformationEvent;
 import com.serilum.entityinformation.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;

@@ -1,7 +1,7 @@
 package com.serilum.entityinformation;
 
 
-import com.natamus.collective.translations.ServerTranslationPack;
+import com.serilum.collective.translations.ServerTranslationPack;
 import com.serilum.entityinformation.util.Reference;
 
 public class ModCommon {

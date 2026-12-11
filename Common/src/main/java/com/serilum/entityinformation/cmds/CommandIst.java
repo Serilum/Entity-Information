@@ -3,11 +3,11 @@ package com.serilum.entityinformation.cmds;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
-import net.minecraft.server.permissions.Permissions;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -19,14 +19,14 @@ import net.minecraft.world.item.component.CustomData;
 public class CommandIst {
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
 		dispatcher.register(Commands.literal("ist")
-			.requires((iCommandSender) -> iCommandSender.getEntity() instanceof Player && iCommandSender.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
+			.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS))
 			.executes((command) -> {
 				processInformationstick(command);
 				return 1;
 			})
 		);
 		dispatcher.register(Commands.literal("informationstick")
-			.requires((iCommandSender) -> iCommandSender.getEntity() instanceof Player && iCommandSender.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
+			.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS))
 			.executes((command) -> {
 				processInformationstick(command);
 				return 1;
